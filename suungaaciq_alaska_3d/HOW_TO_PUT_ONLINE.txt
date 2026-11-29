@@ -1,0 +1,30 @@
+How to put this 3D scene online
+===============================
+
+This folder is a complete website: index.html holds the whole scene (no other files are
+needed). Double-click index.html to look at it in your browser.
+
+GitHub Pages
+------------
+1. Make a new repository on github.com (it must be public on a free account).
+2. Upload the files in this folder (index.html and .nojekyll) to the top of the repository:
+   Add file > Upload files, then Commit changes.
+3. Settings > Pages: under "Build and deployment" choose "Deploy from a branch", the branch
+   main and the folder / (root), then Save.
+4. Wait a minute or two (the Actions tab shows when it is published). The page is at
+   https://<your user name>.github.io/<repository name>/
+
+A "404" page usually means one of these:
+- the file isn't called index.html (GitHub Pages opens index.html at the site's address;
+  any other name has to be added to the end of the address, exactly as written);
+- index.html isn't in the folder chosen in Settings > Pages (the top of the repository, or /docs);
+- Pages hasn't finished publishing yet.
+
+Google Sites
+------------
+Insert > Embed > By URL, and paste the page's address (for example the GitHub Pages address
+above). Or Insert > Embed > Embed code and paste the whole of index.html for a small scene.
+
+Other web hosts
+---------------
+Upload index.html anywhere that serves web pages; it needs nothing else.
